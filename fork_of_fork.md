@@ -1,0 +1,2 @@
+# fork의 fork
+imyagirl/kken-ma-rit-gi는 imyaman/kkeun-ma-rit-gi 저장소의 fork입니다. imyagirl/kken-ma-rit-gi의 fork를 imyaman 계정으로 만들려고하니 안 됩니다. 굳이 하려면 organization을 바꿔서 할 수는 있습니다. stackoverflow에 "fork of for"라는 주제로 검색해보니, 누군가 github에 물어보았고, 지원할 계획은 없다는 답을 받았다고 합니다.
